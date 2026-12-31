@@ -11,6 +11,7 @@ Exploratory data analysis and visualizations of IPL match, batting, and bowling 
 | `orange_cap.csv` | Top run-scorers dataset |
 | `purple_cap.csv` | Top wicket-takers dataset |
 | `deliveries.csv` | Ball-by-ball deliveries dataset |
+| `images/` | Exported graph PNGs from the notebook |
 
 ## Tech Stack
 
@@ -38,11 +39,15 @@ In `data...ipl.ipynb`, `matches.csv` is cleaned before analysis by:
   - **CSK & RR:** 4 wins each
   - **Not decided:** 3 matches
 
+![Match Wins by Team](images/match_wins_by_team.png)
+
 ### 2. How Teams Win *(Bar Chart)*
 - **Chart:** `matplotlib` bar chart comparing wins by runs (`wb_runs`) vs. wins by wickets (`wb_wickets`).
 - **Findings:**
   - **Won by wickets (chasing):** 37 matches
   - **Won by runs (defending):** 33 matches
+
+![How Teams Win](images/winning_method.png)
 
 ### 3. Top 3 Players by Cumulative High Score *(Horizontal Bar Chart)*
 - **Chart:** `barh` plot summing `highscore` grouped by `top_scorer`.
@@ -50,6 +55,8 @@ In `data...ipl.ipynb`, `matches.csv` is cleaned before analysis by:
   1. **Nicholas Pooran:** 293.0
   2. **Virat Kohli:** 269.0
   3. **Sai Sudarshan:** 253.0
+
+![Top 3 Players by Cumulative High Score](images/top3_cumulative_highscore.png)
 
 ### 4. Additional Match & Season Highlights
 - **Most Played Venue:** **Narendra Modi Stadium, Ahmedabad** (9 matches)
